@@ -83,8 +83,8 @@ function initializeNativeOtel(config: {
 
   sdkInstance = new NodeSDK({
     traceExporter,
-    metricReader,
-    logRecordProcessor: logProcessor,
+    metricReaders: [metricReader],
+    logRecordProcessors: [logProcessor],
     instrumentations: [
       getNodeAutoInstrumentations({
         "@opentelemetry/instrumentation-fs": {
