@@ -1,4 +1,4 @@
-import { SeverityNumber } from "@opentelemetry/api-logs";
+import { SeverityNumber } from "@opentelemetry/api";
 import { expect, test } from "vitest";
 import { isKnownLevel, toSeverityNumber } from "../../../src/otel/logger";
 

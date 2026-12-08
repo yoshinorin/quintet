@@ -1,5 +1,4 @@
-import { context, trace } from "@opentelemetry/api";
-import { logs, SeverityNumber } from "@opentelemetry/api-logs";
+import { context, logs, SeverityNumber, trace } from "@opentelemetry/api";
 import type { PostProcess } from "../utils/logger";
 
 const levelMap: Record<string, SeverityNumber> = {
