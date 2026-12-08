@@ -65,6 +65,9 @@ module.exports = {
   compress: false, // already gzipped with the `HTTP server`. No need with `Next.js`.
   serverExternalPackages: [
     "@opentelemetry/auto-instrumentations-node",
+    "@opentelemetry/exporter-logs-otlp-grpc",
+    "@opentelemetry/exporter-metrics-otlp-grpc",
+    "@opentelemetry/exporter-trace-otlp-grpc",
     "@opentelemetry/sdk-node",
     "pino"
   ]
